@@ -1,5 +1,5 @@
 (() => {
-  const STORAGE_KEY = "dosearc_lang";
+  const STORAGE_KEY = "arcelo_lang";
   const SUPPORTED_LANGS = new Set(["en", "uk"]);
 
   // Store default English strings captured from initial DOM
@@ -55,7 +55,7 @@
 
   function applyLang(lang, persist = true) {
     const normalized = SUPPORTED_LANGS.has(lang) ? lang : "en";
-    const dict = (window.DOSEARC_I18N && window.DOSEARC_I18N[normalized]) || {};
+    const dict = (window.ARCELO_I18N && window.ARCELO_I18N[normalized]) || {};
 
     document.documentElement.lang = normalized;
 
@@ -162,7 +162,7 @@
       window.addEventListener("resize", () => measureFit(false));
     }
 
-    window.addEventListener("dosearc:langchange", () => measureFit(true));
+    window.addEventListener("arcelo:langchange", () => measureFit(true));
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => measureFit(true));
     }
@@ -178,7 +178,7 @@
       btn.addEventListener("click", () => {
         const targetLang = btn.getAttribute("data-lang-btn") || "en";
         applyLang(targetLang, true);
-        window.dispatchEvent(new CustomEvent("dosearc:langchange"));
+        window.dispatchEvent(new CustomEvent("arcelo:langchange"));
       });
     });
 
