@@ -91,6 +91,18 @@
         // Ignore storage errors
       }
     }
+
+    syncResponsiveTableLabels();
+  }
+
+  function syncResponsiveTableLabels() {
+    document.querySelectorAll(".table-wrap table").forEach((table) => {
+      const headers = table.querySelectorAll("thead th");
+      headers.forEach((th, index) => {
+        const label = (th.textContent || "").trim().replace(/"/g, '\\"');
+        table.style.setProperty(`--label-${index + 1}`, `"${label}"`);
+      });
+    });
   }
 
   function setupResponsiveNavbar() {

@@ -527,9 +527,11 @@
     color: var(--accent-amber);
   }
 
-  /* Medication Table */
+  /* Medication Table (Responsive Container Stacked Cards) */
   .table-wrap {
     overflow-x: auto;
+    max-inline-size: 100%;
+    container-type: inline-size;
     border-radius: var(--radius-md);
     border: 1px solid var(--border);
     background: var(--bg-elevated);
@@ -538,7 +540,8 @@
 
   table {
     width: 100%;
-    border-collapse: collapse;
+    border-collapse: separate;
+    border-spacing: 0;
     font-size: 0.93rem;
   }
 
@@ -549,7 +552,7 @@
     border-bottom: 1px solid var(--border);
   }
 
-  th {
+  thead th {
     background: var(--bg-subtle);
     font-size: 0.84rem;
     font-weight: 700;
@@ -558,13 +561,101 @@
     white-space: nowrap;
   }
 
+  tbody th[scope="row"] {
+    font-weight: 700;
+    color: var(--text);
+    background: var(--bg-elevated);
+  }
+
   th:nth-child(n + 3),
   td:nth-child(n + 3) {
     white-space: nowrap;
   }
 
+  tr:last-child th,
   tr:last-child td {
     border-bottom: 0;
+  }
+
+  @container (width < 640px) {
+    .table-wrap {
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+      overflow-x: visible;
+    }
+
+    table,
+    tbody,
+    tr,
+    th,
+    td {
+      display: block;
+    }
+
+    thead {
+      display: none;
+    }
+
+    tbody {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    tbody tr {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    tbody th[scope="row"] {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.78rem 1rem;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.98rem;
+    }
+
+    tbody td {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.65rem 1rem;
+      text-align: right;
+      white-space: normal;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody tr td:last-child {
+      border-bottom: 0;
+    }
+
+    tbody td::before {
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-align: left;
+      flex-shrink: 0;
+    }
+
+    tbody td:nth-child(2)::before {
+      content: var(--label-2, "Examples");
+    }
+
+    tbody td:nth-child(3)::before {
+      content: var(--label-3, "Half-life");
+    }
+
+    tbody td:nth-child(4)::before {
+      content: var(--label-4, "Peak");
+    }
   }
 
   /* Pricing Comparison */
