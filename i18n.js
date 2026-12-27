@@ -1,6 +1,7 @@
 window.ARCELO_I18N = {
   uk: {
     "nav.overview": "Огляд",
+    "nav.guide": "Гайд GLP-1",
     "nav.support": "Підтримка та FAQ",
     "nav.privacy": "Політика конфіденційності",
     "nav.terms": "Умови використання",
@@ -13,6 +14,7 @@ window.ARCELO_I18N = {
     "index.hero.title": "Фіксуйте кожен GLP-1 укол у 2 тапи — зрозуміло і без здогадок.",
     "index.hero.subtitle": "Arcelo поєднує швидкий запис ін’єкцій, чергування 6 зон тіла, щоденник ваги, замірів тіла, білка, води, харчового шуму (Food Noise) й симптомів та наочну 1-камерну фармакокінетичну криву зі збереженням на 100% локально на iPhone та опціональним блокуванням Face ID / Touch ID.",
     "index.hero.ctaPrimary": "Огляд можливостей",
+    "index.hero.ctaGuide": "Гайд по GLP-1",
     "index.hero.ctaSupport": "Підтримка та FAQ",
     "index.panel.platform": "iPhone • iOS 17+ • SwiftUI і SwiftData",
     "index.panel.pill1Title": "Запис у 2 тапи",

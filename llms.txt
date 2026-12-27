@@ -1,0 +1,64 @@
+# Arcelo: GLP-1 Shot Tracker
+
+> Private, on-device iOS wellness journal for tracking GLP-1 and multi-agonist injections, 6-zone body rotation, weight, body measurements, Food Noise, protein, water, vial/pen inventory, and estimated 1-compartment Bateman pharmacokinetic level curves — with zero accounts, zero developer servers, zero ad tracking, and an optional one-time Lifetime unlock.
+
+- **App Store:** https://apps.apple.com/app/id6850121896 (Apple ID: `6850121896`, v1.0.0 submitted for review)
+- **Website:** https://markspancer2018-byte.github.io/arcelo-docs/
+- **Current Version:** v1.0.0
+- **Developer:** Oleksandr Prytula
+- **Support Email:** markspancer2018@gmail.com
+- **Platform:** iPhone / iOS 17+ (`SwiftUI` & `SwiftData`)
+- **Languages:** English (`en`), Ukrainian (`uk`)
+
+## Core Problem Solved
+
+Many GLP-1 shot trackers require account registration, store sensitive health records on third-party servers, lock even basic 7-day concentration curves behind recurring subscriptions, or lack a one-time Lifetime purchase option. Arcelo keeps 100% of records locally on your iPhone (`SwiftData`), provides a generous free core (including 2-tap shot logging, 6-zone site rotation, 7-day estimated curve, weight/measurements, Food Noise, reminders, Apple Calendar sync, and optional Face ID / Touch ID lock), and offers fair Pro pricing with a Lifetime option.
+
+## Pricing Model
+
+- **Arcelo Free ($0 Forever):** Unlimited 2-tap shot logging, all medication brand presets, flexible dosing intervals, 6-zone body rotation map, 7-day estimated level curve, weight & goal tracking, optional body measurements (waist, hips, chest in cm/in), protein/water quick buttons, 6 daily check-in ratings (1–5) including Food Noise, fixed-time & advance/missed-shot reminders, local Apple Calendar sync, and optional Face ID / Touch ID / passcode app lock.
+- **Arcelo Pro Monthly:** **$4.99 / month** (auto-renewable; local taxes/VAT may apply).
+- **Arcelo Pro Annual:** **$29.99 / year** with a **7-day free trial** for eligible new subscribers (auto-renewable; local taxes/VAT may apply).
+- **Arcelo Pro Lifetime:** **$49.99 one-time purchase** (non-consumable, no recurring charges, includes Apple Family Sharing; local taxes/VAT may apply).
+
+## Supported Medication Presets & Reference PK Averages
+
+Default half-life (`t½`) and time-to-peak (`Tmax`) constants sourced from FDA prescribing labels and published clinical trial averages for mathematical Bateman curve visualization only:
+
+- **Semaglutide** (`Ozempic`, `Wegovy`, `Compounded Semaglutide`): `t½ = 168 h (~7 days)`, `Tmax = 36 h`
+- **Tirzepatide** (`Mounjaro`, `Zepbound`, `Compounded Tirzepatide`): `t½ = 120 h (5 days)`, `Tmax = 24 h`
+- **Dulaglutide** (`Trulicity`): `t½ = 120 h (5 days)`, `Tmax = 48 h`
+- **Liraglutide** (`Saxenda`, `Victoza`): `t½ = 13 h`, `Tmax = 10 h`
+- **Retatrutide** (`Investigational — LY3437943, not FDA-approved`): `t½ = 144 h (6 days)`, `Tmax = 24 h`
+- **Custom**: User-defined medication name, `t½`, and `Tmax`
+
+## Key Features
+
+- **2-Tap Shot Logging:** Pre-fills your active brand preset, dose, timestamp, and next suggested injection site.
+- **6-Zone Body Rotation Map:** Interactive silhouette covering Abdomen L/R, Thigh L/R, and Upper Arm L/R with a star highlighting the next recommended zone from your log history.
+- **Flexible Schedules & Reminders:** Weekly (7-day), split-dosing (3.5-day), 5-day, daily, or custom interval; fixed time-of-day alerts, advance notices (1 hour or 1 day), missed-shot follow-ups, and optional Apple Calendar (`EventKit`) sync.
+- **Estimated Level Curve:** 1-compartment first-order Bateman model with shot superposition. Free 7-day curve included; Pro unlocks 30-day, 90-day, and All-Time curves with weight & symptom overlays.
+- **Habits, Body Measurements & Food Noise:** Track weight toward your goal, optional waist, hips, and chest measurements (`cm`/`in`), one-tap protein (`+20g`/`+30g`) and hydration (`+250ml`/`+500ml`), and 6 check-in categories (1–5) including Food Noise.
+- **Vial & Pen Inventory (Pro):** Track remaining mg and doses across multi-dose vials or pens, auto-deduct on every logged shot, and monitor the 28-day open-vial countdown.
+- **Clinician PDF & Full Data Ownership (Pro):** Export localized English or Ukrainian multi-page PDF summaries (with measurements and Food Noise) for doctor visits, plus full JSON and CSV backup/restore.
+- **Apple Health & Widgets (Pro):** Optional two-way Apple Health (`HealthKit`) sync for weight, water, and protein, plus Home Screen and Lock Screen `WidgetKit` widgets.
+- **On-Device Privacy & Biometric Lock:** Zero accounts, zero developer servers, zero analytics/ad SDKs (`NSPrivacyTracking = false`), and optional Face ID / Touch ID / passcode app lock (`LocalAuthentication`).
+
+## Quick 4-Step Workflow
+
+1. Select your medication brand preset (e.g., Ozempic, Wegovy, Mounjaro, Zepbound, Trulicity, Saxenda, Victoza, compounded, or custom) and dosing cadence (7-day, 3.5-day split, 5-day, daily, or custom).
+2. Log each shot in 2 taps using the interactive 6-zone body map (Abdomen L/R, Thigh L/R, Arm L/R).
+3. Review your estimated Bateman pharmacokinetic level curve (7-day curve free; 30D/90D/All-Time in Pro) alongside daily weight, body measurements, protein, water, and Food Noise check-ins.
+4. Keep data 100% locally on your iPhone (optionally locked with Face ID / Touch ID), export clinician-ready PDF summaries in EN or UK, or back up everything in JSON/CSV anytime (Pro).
+
+## Medical Disclaimer
+
+Arcelo is a personal wellness journal designed strictly for informational record-keeping. It is not a medical device, does not calculate therapeutic doses, and does not provide medical advice, diagnosis, or treatment. Estimated curves use a simplified 1-compartment Bateman pharmacokinetic model derived from published population averages and may differ significantly from individual blood levels. Always follow your licensed healthcare provider's prescription.
+
+## Pages
+
+- [Home](https://markspancer2018-byte.github.io/arcelo-docs/): Features, supported GLP-1 medication reference table, pricing, and EN/UK switcher.
+- [Private GLP-1 Shot Tracking Guide](https://markspancer2018-byte.github.io/arcelo-docs/glp1-shot-tracking-guide.html): Step-by-step guide to tracking GLP-1 shots, 6-zone rotation, estimated level curves, Food Noise, body measurements, and privacy on iPhone.
+- [Support & FAQ](https://markspancer2018-byte.github.io/arcelo-docs/support.html): Troubleshooting for site rotation, split schedules, 28-day vial timer, widgets, Apple Calendar, Face ID / Touch ID lock, backups, and developer contact.
+- [Privacy Policy](https://markspancer2018-byte.github.io/arcelo-docs/privacy.html): Details on 100% local SwiftData storage, HealthKit non-sharing, EventKit, LocalAuthentication, and zero tracking.
+- [Terms of Use](https://markspancer2018-byte.github.io/arcelo-docs/terms.html): Non-medical wellness disclaimer, mathematical curve notice, Apple Standard EULA, and Arcelo Pro subscription terms.

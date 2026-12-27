@@ -6,9 +6,92 @@
   <meta name="color-scheme" content="light dark">
   <title data-i18n="support.meta.title">Support &amp; FAQ — Arcelo</title>
   <meta name="description" data-i18n-content="support.meta.desc" content="Get help with Arcelo: 2-tap shot logging, 6-zone rotation, 28-day vial timer, Apple Health sync, backups, widgets, and Pro subscriptions.">
+  <link rel="canonical" href="https://markspancer2018-byte.github.io/arcelo-docs/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Arcelo">
+  <meta property="og:url" content="https://markspancer2018-byte.github.io/arcelo-docs/support.html">
+  <meta property="og:title" content="Support &amp; FAQ — Arcelo: GLP-1 Shot Tracker">
+  <meta property="og:description" content="Answers on 6-zone body rotation, split dosing, Food Noise, body measurements, 28-day vial inventory, widgets, Apple Calendar sync, Face ID / Touch ID lock, and JSON/CSV backups.">
+  <meta property="og:image" content="https://markspancer2018-byte.github.io/arcelo-docs/assets/app-icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Support &amp; FAQ — Arcelo">
+  <meta name="twitter:description" content="Get help with Arcelo: 2-tap shot logging, 6-zone rotation, 28-day vial timer, Apple Health sync, backups, widgets, and Pro subscriptions.">
+  <meta name="twitter:image" content="https://markspancer2018-byte.github.io/arcelo-docs/assets/app-icon.png">
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
   <link rel="apple-touch-icon" href="./assets/app-icon.png">
   <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does the 6-zone body rotation map work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Arcelo tracks Abdomen L/R, Thigh L/R, and Arm L/R. A teal zone with a star marks the next suggested zone based on your previous shots, while an indigo highlight with a border marks the zone you tapped so you can review or log directly into any area you prefer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I track split doses or custom intervals (like every 3.5 or 5 days)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. In Onboarding or Settings > Protocol, choose Daily, Every 3.5 Days (Split), Every 5 Days, Weekly (7 Days), or Custom interval in days. Arcelo overlays every logged shot in the Bateman pharmacokinetic curve regardless of schedule."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I log weight, body measurements, and Food Noise?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On the Today tab, tap the Weight tile to open dedicated weight and optional body measurement logging (waist, hips, chest, plus quick -0.5 / -0.1 / +0.1 / +0.5 steppers and recent log history), or tap the Side Effects tile to jump straight to 1–5 ratings including Food Noise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the 28-day vial/pen inventory timer work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Logs & Supplies (Arcelo Pro), add a pen or multi-dose vial with its total mg and opened date. When you link a shot to that container, Arcelo automatically subtracts the logged mg and counts down 28 days from the first puncture date."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why isn't my Home Screen widget updating immediately?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Home Screen and Lock Screen widgets require Arcelo Pro and use WidgetKit timelines triggered automatically after every shot. If iOS pauses background widget refreshes during Low Power Mode, opening Arcelo refreshes the shared snapshot right away."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I restore my Pro subscription or move data to a new iPhone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "To restore Pro on a new device using the same Apple Account, open Settings and tap Restore Purchases. Because all health entries stay 100% on-device with zero cloud account, export a JSON backup in Settings > Backup & Export (Pro) before switching phones and import it on your new device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do custom reminders and Apple Calendar sync work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In Settings > Reminders you can lock alerts to a fixed time of day (for example 09:00), add an advance notice (1 hour or 1 day ahead), and schedule a missed-shot follow-up. Under Settings > Apple Calendar you can also sync your next scheduled shot (and optionally completed shots) directly into any writable iPhone calendar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I lock Arcelo with Face ID, Touch ID, or my passcode?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. App Lock is optional and disabled by default. You can turn it on during initial onboarding or anytime under Settings > Privacy & Security. Arcelo locks automatically when you leave the app and unlocks using your device biometrics or passcode."
+        }
+      }
+    ]
+  }
+  </script>
   <script src="./i18n.js" defer></script>
   <script src="./site.js" defer></script>
 </head>
@@ -24,6 +107,7 @@
 
       <div id="site-menu" class="nav-menu" popover="auto">
         <a href="./index.html" data-i18n="nav.overview">Overview</a>
+        <a href="./glp1-shot-tracking-guide.html" data-i18n="nav.guide">GLP-1 Guide</a>
         <a href="./support.html" aria-current="page" data-i18n="nav.support">Support &amp; FAQ</a>
         <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
         <a href="./terms.html" data-i18n="nav.terms">Terms of Use</a>
@@ -112,6 +196,7 @@
       </div>
       <div class="footer-links">
         <a href="./index.html" data-i18n="nav.overview">Overview</a>
+        <a href="./glp1-shot-tracking-guide.html" data-i18n="nav.guide">GLP-1 Guide</a>
         <a href="./support.html" data-i18n="nav.support">Support &amp; FAQ</a>
         <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
         <a href="./terms.html" data-i18n="nav.terms">Terms of Use</a>

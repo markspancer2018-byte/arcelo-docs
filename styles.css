@@ -759,6 +759,43 @@
     color: var(--text-muted);
   }
 
+  /* Numbered Guide Steps */
+  .guide-steps {
+    list-style: none;
+    counter-reset: guide-step;
+    display: grid;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+  }
+
+  .guide-step {
+    counter-increment: guide-step;
+    position: relative;
+    padding-inline-start: 4.1rem;
+  }
+
+  .guide-step::before {
+    content: counter(guide-step);
+    position: absolute;
+    inset-block-start: 1.25rem;
+    inset-inline-start: 1.25rem;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+    background: var(--brand-soft);
+    color: var(--brand);
+    border: 1px solid var(--border-strong);
+  }
+
+  .guide-step p:last-child {
+    margin-bottom: 0;
+  }
+
   /* FAQ Accordion */
   .faq-list {
     display: grid;

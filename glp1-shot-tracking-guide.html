@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>How to Track GLP-1 Shots &amp; Estimated Levels Privately on iPhone — Arcelo Guide</title>
+  <meta name="description" content="Practical iPhone guide to logging Ozempic, Wegovy, Mounjaro, and Zepbound shots in 2 taps, rotating 6 body sites, reading a free 7-day Bateman level curve, tracking Food Noise and measurements, and keeping data 100% local with Face ID / Touch ID lock.">
+  <link rel="canonical" href="https://markspancer2018-byte.github.io/arcelo-docs/glp1-shot-tracking-guide.html">
+  <!-- POST-APPROVAL: <meta name="apple-itunes-app" content="app-id=6850121896"> -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Arcelo">
+  <meta property="og:url" content="https://markspancer2018-byte.github.io/arcelo-docs/glp1-shot-tracking-guide.html">
+  <meta property="og:title" content="How to Track GLP-1 Shots &amp; Estimated Levels Privately on iPhone">
+  <meta property="og:description" content="Step-by-step guide to 2-tap GLP-1 injection logging, 6-zone site rotation, free 7-day Bateman curves, Food Noise, body measurements, and zero-account privacy on iOS.">
+  <meta property="og:image" content="https://markspancer2018-byte.github.io/arcelo-docs/assets/app-icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="How to Track GLP-1 Shots &amp; Estimated Levels Privately on iPhone">
+  <meta name="twitter:description" content="Private, on-device GLP-1 journaling on iPhone with Arcelo: free 7-day curve, 6-zone body map, Food Noise, measurements, Face ID / Touch ID lock, and a $49.99 Lifetime option.">
+  <meta name="twitter:image" content="https://markspancer2018-byte.github.io/arcelo-docs/assets/app-icon.png">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="apple-touch-icon" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How to Track GLP-1 Shots & Estimated Levels Privately on iPhone",
+        "description": "Step-by-step guide to private, on-device GLP-1 shot logging, 6-zone site rotation, Bateman pharmacokinetic level curves, Food Noise, body measurements, and clinician PDF summaries on iPhone.",
+        "datePublished": "2026-12-27",
+        "dateModified": "2026-12-27",
+        "inLanguage": "en",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://markspancer2018-byte.github.io/arcelo-docs/glp1-shot-tracking-guide.html"
+        },
+        "image": "https://markspancer2018-byte.github.io/arcelo-docs/assets/app-icon.png",
+        "author": {
+          "@type": "Person",
+          "name": "Oleksandr Prytula",
+          "email": "markspancer2018@gmail.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Arcelo",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://markspancer2018-byte.github.io/arcelo-docs/assets/app-icon.png"
+          }
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Track GLP-1 Shots & Estimated Levels Privately on iPhone",
+        "description": "Set up a local-only, zero-account GLP-1 shot journal on iPhone with Arcelo.",
+        "totalTime": "PT2M",
+        "tool": [
+          {
+            "@type": "HowToTool",
+            "name": "Arcelo: GLP-1 Shot Tracker (iPhone, iOS 17+)"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Choose your medication preset and dosing schedule",
+            "text": "Pick your prescribed brand preset (Ozempic, Wegovy, Compounded Semaglutide, Mounjaro, Zepbound, Compounded Tirzepatide, Trulicity, Saxenda, Victoza, Retatrutide investigational trial preset, or Custom) and set your interval: weekly (7 days), split (3.5 days), every 5 days, daily, or custom."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Log each shot in 2 taps and rotate all 6 injection zones",
+            "text": "Tap Log Shot on the Today tab and confirm the pre-filled dose, timestamp, and recommended zone. Arcelo rotates across Abdomen L/R, Thigh L/R, and Upper Arm L/R, marking the next suggested site with a star."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Read your estimated Bateman 1-compartment level curve",
+            "text": "View the free 7-day estimated level curve built from published population half-life and time-to-peak averages using shot superposition. Upgrade to Pro for 30-day, 90-day, and All-Time curves overlaid with weight and symptom trends. Treat the curve strictly as a mathematical approximation, not a blood test."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Track measurements, Food Noise, supplies, and private backups",
+            "text": "Record weight toward your goal, optional waist, hips, and chest measurements (cm/in), one-tap protein and water totals, and 6 daily check-in categories (1–5) including Food Noise. Lock the journal with Face ID / Touch ID / passcode, and use Pro for 28-day open-vial inventory tracking, localized English/Ukrainian doctor PDF exports, Apple Health sync, widgets, and JSON/CSV backups."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Arcelo require an account or send my GLP-1 data to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Arcelo requires zero account registration and operates zero developer servers. All shots, weight logs, body measurements, Food Noise check-ins, vial inventory, and exported files are stored 100% locally on your iPhone using Apple SwiftData."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the 7-day estimated medication level curve free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The 7-day Bateman pharmacokinetic level curve, 2-tap shot logging, 6-zone body rotation map, weight and measurement tracking, Food Noise check-ins, flexible reminders, Apple Calendar sync, and Face ID / Touch ID lock are all free forever. Arcelo Pro unlocks 30-day, 90-day, and All-Time curves with overlays, vial inventory, PDF reports, Apple Health sync, widgets, and JSON/CSV backup/restore."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are estimated GLP-1 level curves medical measurements?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Estimated curves use a simplified 1-compartment first-order Bateman pharmacokinetic equation derived from published population averages (t½ and Tmax). Individual absorption, metabolism, and blood concentrations differ significantly. Arcelo is a personal wellness journal only and does not provide medical advice or dosing recommendations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I track split doses or custom intervals like every 3.5 or 5 days?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Choose Daily, Every 3.5 Days (Split), Every 5 Days, Weekly (7 Days), or any Custom interval in days. Every logged injection is superimposed onto the estimated level curve regardless of dosing cadence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Arcelo offer a one-time Lifetime purchase instead of a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Alongside Pro Monthly ($4.99/month) and Pro Annual ($29.99/year with a 7-day free trial for eligible new subscribers), Arcelo offers a one-time Pro Lifetime unlock for $49.99 (local taxes/VAT may apply) with Apple Family Sharing support and no recurring charges."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I lock my GLP-1 journal with Face ID or Touch ID?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. App Lock is optional and off by default. Enable it during onboarding or in Settings > Privacy & Security. Arcelo uses Apple LocalAuthentication directly on-device (Face ID, Touch ID, or device passcode depending on your iPhone model) and never accesses or stores biometric data."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="./i18n.js" defer></script>
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Main navigation">
+      <a class="brand" href="./index.html">
+        <img src="./assets/app-icon.png" alt="Arcelo icon" width="34" height="34">
+        <span>Arcelo</span>
+      </a>
+
+      <div class="nav-spacer"></div>
+
+      <div id="site-menu" class="nav-menu" popover="auto">
+        <a href="./index.html" data-i18n="nav.overview">Overview</a>
+        <a href="./glp1-shot-tracking-guide.html" aria-current="page" data-i18n="nav.guide">GLP-1 Guide</a>
+        <a href="./support.html" data-i18n="nav.support">Support &amp; FAQ</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="./terms.html" data-i18n="nav.terms">Terms of Use</a>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="uk" aria-pressed="false">UK</button>
+      </div>
+
+      <button type="button" class="nav-toggle" popovertarget="site-menu" aria-label="Menu">
+        <span aria-hidden="true">&#9776;</span>
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article class="prose">
+      <header class="page-header">
+        <div class="eyebrow">iPhone Privacy Guide • On-Device GLP-1 Journal</div>
+        <h1>How to Track GLP-1 Shots &amp; Estimated Levels Privately on iPhone</h1>
+        <p class="lead">Medication logs, body weight, measurements, and side-effect notes are among the most personal records on your phone. This guide walks through keeping a structured GLP-1 journal for Ozempic, Wegovy, Mounjaro, Zepbound, Trulicity, Saxenda, Victoza, or custom protocols — stored 100% locally on your iPhone with no cloud account required.</p>
+      </header>
+
+      <section class="prose-block" aria-labelledby="why-local-heading">
+        <h2 id="why-local-heading">Why Keep a Local-Only GLP-1 Journal?</h2>
+        <p>Many tracking apps ask you to create a cloud account before logging your first injection, transmit medication history to third-party servers, or lock even a basic 7-day curve behind a recurring subscription. Keeping your journal strictly on-device using Apple SwiftData gives you complete control:</p>
+        <ul>
+          <li><strong>Zero account &amp; zero developer servers:</strong> Your shot history, weight, waist/hips/chest measurements, and Food Noise scores never leave your iPhone.</li>
+          <li><strong>Zero ad tracking or analytics SDKs:</strong> No IDFA collection, no cross-app tracking, and no third-party marketing scripts (<code>NSPrivacyTracking = false</code>).</li>
+          <li><strong>Optional biometric privacy lock:</strong> Protect the journal with Apple Face ID, Touch ID (including iPhone Duo), or your device passcode via on-device <code>LocalAuthentication</code>.</li>
+          <li><strong>Full data portability:</strong> Export clinician-ready PDF summaries (English or Ukrainian) and full JSON/CSV backups anytime with Arcelo Pro.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="steps-heading">
+        <div class="section-heading">
+          <h2 id="steps-heading">4-Step Setup for Private GLP-1 Tracking</h2>
+          <p>Everything below takes under two minutes on iPhone (iOS 17+).</p>
+        </div>
+
+        <ol class="guide-steps">
+          <li class="card guide-step">
+            <h3>Choose your medication preset and dosing schedule</h3>
+            <p>Select your exact prescribed brand preset — <strong>Ozempic</strong>, <strong>Wegovy</strong>, or <strong>Compounded Semaglutide</strong> (<code>t½ = 168 h</code>, <code>Tmax = 36 h</code>); <strong>Mounjaro</strong>, <strong>Zepbound</strong>, or <strong>Compounded Tirzepatide</strong> (<code>t½ = 120 h</code>, <code>Tmax = 24 h</code>); <strong>Trulicity</strong> (<code>t½ = 120 h</code>, <code>Tmax = 48 h</code>); <strong>Saxenda</strong> or <strong>Victoza</strong> (<code>t½ = 13 h</code>, <code>Tmax = 10 h</code>); <strong>Retatrutide</strong> (labeled <em>Investigational — LY3437943, not FDA-approved</em>); or <strong>Custom</strong> with your own reference constants.</p>
+            <p>Match your prescribed cadence: weekly (7 days), split-dosing (every 3.5 days), every 5 days, daily, or any custom interval. Optionally enable fixed time-of-day alerts (e.g., 09:00), advance notices (1 hour or 1 day ahead), missed-shot follow-ups, and local Apple Calendar sync.</p>
+          </li>
+
+          <li class="card guide-step">
+            <h3>Log every shot in 2 taps and rotate all 6 injection zones</h3>
+            <p>Open the <strong>Today</strong> tab and tap <strong>Log Shot</strong>. Arcelo pre-fills your current medication, dose, timestamp, and recommended injection zone so logging takes two quick taps.</p>
+            <p>The interactive 6-zone body map tracks <strong>Abdomen (Left / Right)</strong>, <strong>Thigh (Left / Right)</strong>, and <strong>Upper Arm (Left / Right)</strong>. A teal star automatically marks the next suggested zone based on your previous injection history, helping you rotate consistently without spreadsheets or notes.</p>
+          </li>
+
+          <li class="card guide-step">
+            <h3>Read your estimated Bateman 1-compartment level curve</h3>
+            <p>Arcelo includes a <strong>free 7-day estimated level curve</strong> built with a 1-compartment first-order Bateman pharmacokinetic equation and shot superposition. Every real logged injection — weekly, split, or custom — is added onto the curve so you can visualize build-up, peak timing, and decay trends.</p>
+            <p>With <strong>Arcelo Pro</strong>, unlock <strong>30-day, 90-day, and All-Time curves</strong> with weight and symptom overlays. Remember: pharmacokinetic curves are mathematical approximations derived from published population averages, <em>not</em> individual blood concentration measurements.</p>
+          </li>
+
+          <li class="card guide-step">
+            <h3>Track measurements, Food Noise, 28-day vials, and doctor PDFs</h3>
+            <p>Weight plateaus happen even when body composition improves. Log daily <strong>weight toward your goal</strong>, optional <strong>waist, hips, and chest measurements</strong> (<code>cm</code> or <code>in</code>), one-tap <strong>protein</strong> (<code>+20g</code> / <code>+30g</code>) and <strong>water</strong> (<code>+250ml</code> / <code>+500ml</code>), and 6 daily check-in categories rated 1–5 including <strong>Food Noise</strong>.</p>
+            <p>Enable optional <strong>Face ID / Touch ID / passcode lock</strong> in <em>Settings &gt; Privacy &amp; Security</em>. In <strong>Arcelo Pro</strong>, track remaining mg and doses across pens or multi-dose vials with an automatic <strong>28-day open-vial countdown</strong>, sync weight/water/protein two-way with Apple Health, add Home/Lock Screen widgets, and generate clean multi-page <strong>PDF reports (EN &amp; UK)</strong> for healthcare appointments.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="comparison-table-heading">
+        <div class="section-heading">
+          <h2 id="comparison-table-heading">Quick Comparison: Privacy, Features &amp; Pricing</h2>
+          <p>How Arcelo Free and Arcelo Pro compare against typical cloud-based subscription trackers.</p>
+        </div>
+
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="comparison-table-heading">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col">Arcelo Free</th>
+                <th scope="col">Arcelo Pro</th>
+                <th scope="col">Typical Cloud Trackers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Account &amp; cloud storage</th>
+                <td>No account • 100% local</td>
+                <td>No account • 100% local</td>
+                <td>Account &amp; cloud sync often required</td>
+              </tr>
+              <tr>
+                <th scope="row">7-day estimated level curve</th>
+                <td>Included free forever</td>
+                <td>7D + 30D, 90D &amp; All-Time + overlays</td>
+                <td>Often locked behind paywall</td>
+              </tr>
+              <tr>
+                <th scope="row">6-zone body rotation map</th>
+                <td>Included free (star suggestion)</td>
+                <td>Included + full history</td>
+                <td>Varies by app</td>
+              </tr>
+              <tr>
+                <th scope="row">Food Noise &amp; body measurements</th>
+                <td>1–5 scale + waist / hips / chest</td>
+                <td>Included + PDF summaries</td>
+                <td>Often weight-only or paid tier</td>
+              </tr>
+              <tr>
+                <th scope="row">Face ID / Touch ID app lock</th>
+                <td>Included free (optional)</td>
+                <td>Included free (optional)</td>
+                <td>Sometimes paid or unavailable</td>
+              </tr>
+              <tr>
+                <th scope="row">28-day vial &amp; pen inventory</th>
+                <td>—</td>
+                <td>Auto-deduct + 28-day timer</td>
+                <td>Limited or paid tier</td>
+              </tr>
+              <tr>
+                <th scope="row">Doctor PDF &amp; JSON/CSV backups</th>
+                <td>—</td>
+                <td>Localized EN/UK PDF + JSON/CSV</td>
+                <td>Often CSV-only or no restore</td>
+              </tr>
+              <tr>
+                <th scope="row">Pricing &amp; ownership</th>
+                <td>$0 forever</td>
+                <td>$4.99/mo, $29.99/yr (7-day trial), or $49.99 Lifetime</td>
+                <td>Subscription-only recurring fees</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="guide-faq-heading">
+        <div class="section-heading">
+          <h2 id="guide-faq-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does Arcelo require an account or send my GLP-1 data to a server?</summary>
+            <div class="faq-body">No. Arcelo requires zero account registration and operates zero developer servers. All shots, weight logs, body measurements, Food Noise check-ins, vial inventory, and exported files are stored 100% locally on your iPhone using Apple SwiftData.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is the 7-day estimated medication level curve free?</summary>
+            <div class="faq-body">Yes. The 7-day Bateman pharmacokinetic level curve, 2-tap shot logging, 6-zone body rotation map, weight and measurement tracking, Food Noise check-ins, flexible reminders, Apple Calendar sync, and Face ID / Touch ID lock are all free forever. Arcelo Pro unlocks 30-day, 90-day, and All-Time curves with overlays, vial inventory, PDF reports, Apple Health sync, widgets, and JSON/CSV backup/restore.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are estimated GLP-1 level curves medical measurements?</summary>
+            <div class="faq-body">No. Estimated curves use a simplified 1-compartment first-order Bateman pharmacokinetic equation derived from published population averages (t½ and Tmax). Individual absorption, metabolism, and blood concentrations differ significantly. Arcelo is a personal wellness journal only and does not provide medical advice or dosing recommendations.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I track split doses or custom intervals like every 3.5 or 5 days?</summary>
+            <div class="faq-body">Yes. Choose Daily, Every 3.5 Days (Split), Every 5 Days, Weekly (7 Days), or any Custom interval in days. Every logged injection is superimposed onto the estimated level curve regardless of dosing cadence.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Does Arcelo offer a one-time Lifetime purchase instead of a subscription?</summary>
+            <div class="faq-body">Yes. Alongside Pro Monthly ($4.99/month) and Pro Annual ($29.99/year with a 7-day free trial for eligible new subscribers), Arcelo offers a one-time Pro Lifetime unlock for $49.99 (local taxes/VAT may apply) with Apple Family Sharing support and no recurring charges.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I lock my GLP-1 journal with Face ID or Touch ID?</summary>
+            <div class="faq-body">Yes. App Lock is optional and off by default. Enable it during onboarding or in Settings &gt; Privacy &amp; Security. Arcelo uses Apple LocalAuthentication directly on-device (Face ID, Touch ID, or device passcode depending on your iPhone model) and never accesses or stores biometric data.</div>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="guide-disclaimer-heading">
+        <div class="callout callout-amber">
+          <h2 id="guide-disclaimer-heading">Medical Disclaimer &amp; Mathematical Approximation Notice</h2>
+          <p>Arcelo is a personal wellness journal designed strictly for informational record-keeping. It is not a medical device, does not calculate therapeutic doses, and does not provide medical advice, diagnosis, or treatment. Estimated curves use a simplified 1-compartment Bateman model based on published population averages and may differ significantly from individual blood levels. Always follow your licensed healthcare provider's prescription and guidance.</p>
+          <div class="btn-row mt-sm">
+            <!-- POST-APPROVAL: <a class="btn btn-primary" href="https://apps.apple.com/app/id6850121896">Download on the App Store</a> -->
+            <a class="btn btn-primary" href="./index.html">Back to Overview</a>
+            <a class="btn btn-secondary" href="./support.html">Support &amp; FAQ</a>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Arcelo</strong> &mdash; <span data-i18n="footer.tagline">Personal GLP-1 Shot Journal</span> &bull;
+        <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html" data-i18n="nav.overview">Overview</a>
+        <a href="./glp1-shot-tracking-guide.html" aria-current="page" data-i18n="nav.guide">GLP-1 Guide</a>
+        <a href="./support.html" data-i18n="nav.support">Support &amp; FAQ</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="./terms.html" data-i18n="nav.terms">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
